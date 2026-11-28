@@ -46,9 +46,3 @@ Evaluated on a stratified 20% holdout set (51 MRI scans) with Test-Time Augmenta
 
 ---
 
-## Getting Started (Google Colab)
-
-1. Open a new notebook in **Google Colab** and enable GPU acceleration (**Runtime -> Change runtime type -> T4 GPU**).
-2. Install dependencies if running outside Colab:
-   ```bash
-   pip install tensorflow opencv-python-headless scikit-learn matplotlib kagglehub
