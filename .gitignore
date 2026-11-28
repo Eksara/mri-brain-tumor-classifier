@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Kaggle dataset & archives
+brain_tumor_dataset/
+.kaggle/
+*.zip
+
+# Trained model weights (remove these lines if you want to commit your saved model)
+*.keras
+*.h5
+
+# OS thumbnails
+.DS_Store
+Thumbs.db
